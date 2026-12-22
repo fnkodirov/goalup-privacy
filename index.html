@@ -71,7 +71,7 @@
 
       <article id="ru" lang="ru">
         <h1>Политика конфиденциальности GoalUp</h1>
-        <p class="muted">Действует с 26 сентября 2026 г., обновлена 16 октября 2026 г.</p>
+        <p class="muted">Действует с 26 сентября 2026 г., обновлена 23 декабря 2026 г.</p>
 
         <p>
           GoalUp — приложение для учёта накоплений на цели. Регистрации и аккаунта нет. Ваши цели,
@@ -92,10 +92,10 @@
           В бесплатной версии на вкладках «Копилки» и «Статистика» показывается один рекламный
           баннер. Его загружает и показывает Google Mobile Ads SDK (Google AdMob) — сторонний сервис
           Google. Чтобы показать рекламу, посчитать показы и нажатия и защититься от мошенничества,
-          Google может получать с устройства рекламный идентификатор Android и другие идентификаторы
-          устройства, IP-адрес (и по нему приблизительное местоположение), сведения об устройстве и
-          приложении, о показах рекламы и нажатиях на неё, а также диагностические данные. Эти
-          данные Google обрабатывает по своим правилам:
+          Google может получать с устройства идентификаторы устройства (на Android — в том числе
+          рекламный идентификатор Android), IP-адрес (и по нему приблизительное местоположение),
+          сведения об устройстве и приложении, о показах рекламы и нажатиях на неё, а также
+          диагностические данные. Эти данные Google обрабатывает по своим правилам:
           <a href="https://policies.google.com/technologies/ads"
             >как Google использует данные в рекламе</a
           >
@@ -106,10 +106,16 @@
           <b>Согласие.</b> Там, где этого требует закон (например, в Европейской экономической зоне,
           Великобритании и Швейцарии), перед показом рекламы приложение показывает форму согласия
           Google (User Messaging Platform). Приложение по умолчанию запрашивает
-          неперсонализированную рекламу; персонализированную — только если вы явно согласились на
-          неё в этой форме. Изменить выбор можно в приложении: «Настройки» → «Конфиденциальность
-          рекламы». Сбросить или удалить рекламный идентификатор можно в настройках Android
-          («Конфиденциальность» → «Реклама»).
+          неперсонализированную рекламу; на Android персонализированную — только если вы явно
+          согласились на неё в этой форме. Изменить выбор можно в приложении: «Настройки» →
+          «Конфиденциальность рекламы». На Android сбросить или удалить рекламный идентификатор
+          можно в настройках системы («Конфиденциальность» → «Реклама»).
+        </p>
+        <p>
+          <b>iPhone и iPad.</b> Приложение не показывает запрос Apple на отслеживание (App Tracking
+          Transparency), поэтому не имеет доступа к рекламному идентификатору Apple (IDFA) и
+          запрашивает только неперсонализированную рекламу, что бы вы ни ответили в форме согласия
+          Google.
         </p>
         <p>
           <b>GoalUp Pro</b> отключает рекламу полностью: баннер не показывается, приложение не
@@ -123,21 +129,25 @@
             папке приложения на устройстве.
           </li>
           <li>
-            <b>Фото</b> выбираются через системное окно Android: приложение получает только то
-            изображение, которое вы выбрали, и копирует его в свою папку.
+            <b>Фото</b> выбираются через системное окно Android или iOS: приложение получает только
+            то изображение, которое вы выбрали, и копирует его в свою папку. На iPhone и iPad
+            картинка с итогами года сохраняется в «Фото», только если вы сами это выберете.
           </li>
           <li>
             <b>Уведомления</b> — для напоминаний, которые вы настроили. Они планируются на самом
             устройстве.
           </li>
           <li>
-            <b>Биометрия</b> — для входа по отпечатку или лицу. Проверку выполняет Android;
-            приложение узнаёт только результат. Код-пароль хранится в защищённом хранилище Android в
-            виде хэша, а не в открытом виде.
+            <b>Биометрия</b> — для входа по отпечатку или лицу. Проверку выполняет система: Android
+            или iOS (Face ID, Touch ID); приложение узнаёт только результат. Код-пароль хранится в
+            защищённом хранилище (на iPhone и iPad — в Связке ключей iOS) в виде хэша, а не в
+            открытом виде.
           </li>
           <li>
-            <b>Интернет, состояние сети и рекламный идентификатор (AD_ID)</b> — нужны рекламе в
-            бесплатной версии. Ваши данные о накоплениях по сети не отправляются.
+            <b>Интернет, состояние сети и рекламный идентификатор (AD_ID)</b> на Android — нужны
+            рекламе в бесплатной версии. На iPhone и iPad реклама тоже загружается через интернет,
+            но рекламный идентификатор приложению недоступен. Ваши данные о накоплениях по сети не
+            отправляются.
           </li>
         </ul>
 
@@ -147,7 +157,10 @@
           сами выберете в системном меню «Поделиться». Еженедельные резервные копии хранятся на
           устройстве. Если на устройстве включено резервное копирование Android, система может
           сохранять данные приложения в ваш аккаунт Google — это делает Google по своим правилам, у
-          разработчика доступа к этим копиям нет. В GoalUp Pro можно включить автоматические
+          разработчика доступа к этим копиям нет. На iPhone и iPad резервная копия устройства (в
+          iCloud или на компьютере) может включать данные приложения по правилам Apple; у
+          разработчика доступа к ней тоже нет. Еженедельные копии и отметка о покупке Pro в эту
+          копию не попадают. В версии для Android с GoalUp Pro можно включить автоматические
           зашифрованные копии в папку, которую вы выберете сами: файл шифруется на устройстве вашим
           паролем и записывается только в эту папку. Если эту папку синхронизирует с облаком другое
           ваше приложение, файл попадёт туда по правилам того сервиса; у разработчика доступа к
@@ -156,19 +169,25 @@
 
         <h2>Покупки</h2>
         <p>
-          GoalUp Pro продаётся только через Google Play: разовая покупка или подписка. Оплату
-          обрабатывает Google Play по своим правилам; разработчик не получает ваших платёжных
-          данных. Чтобы включить Pro, приложение спрашивает у Google Play на устройстве, какие
-          покупки Pro есть у вашего аккаунта, и хранит на устройстве только результат (Pro включён
-          или нет). Эти сведения никуда не отправляются: у приложения нет сервера, аналитики и
-          сторонних сервисов оплаты. Подписку можно отменить в Google Play в любой момент.
+          GoalUp Pro продаётся только через Google Play (Android) и App Store (iPhone и iPad):
+          разовая покупка или подписка. Оплату обрабатывает Google Play или Apple по своим правилам;
+          разработчик не получает ваших платёжных данных. Чтобы включить Pro, приложение спрашивает
+          у Google Play или App Store на устройстве, какие покупки Pro есть у вашего аккаунта, и
+          хранит на устройстве только результат (Pro включён или нет). Эти сведения никуда не
+          отправляются: у приложения нет сервера, аналитики и сторонних сервисов оплаты. Подписку
+          можно отменить в любой момент: на Android — в Google Play, на iPhone и iPad — в
+          «Настройках» iOS → ваше имя → «Подписки».
         </p>
 
         <h2 id="delete-ru">Удаление данных</h2>
         <p>
           Все данные удаляются кнопкой «Удалить все данные» в настройках или вместе с приложением.
-          Данные, которые получил Google в связи с рекламой, хранятся и удаляются по правилам
-          Google.
+          Файлы, которые вы сами экспортировали или сохранили в свою папку, остаются у вас, а
+          резервные копии системы хранятся по правилам Google или Apple. На iPhone и iPad хэш
+          код-пароля может остаться в Связке ключей и после удаления приложения: если вы установите
+          GoalUp заново без восстановления из резервной копии, приложение сбросит его при первом
+          запуске. Кнопка «Удалить все данные» удаляет его сразу. Данные, которые получил Google в
+          связи с рекламой, хранятся и удаляются по правилам Google.
         </p>
 
         <h2>Дети</h2>
@@ -183,7 +202,7 @@
 
       <article id="en" lang="en">
         <h1>GoalUp Privacy Policy</h1>
-        <p class="muted">Effective September 26, 2026, updated October 16, 2026</p>
+        <p class="muted">Effective September 26, 2026, updated December 23, 2026</p>
 
         <p>
           GoalUp is an app for tracking savings toward your goals. There is no sign-up and no
@@ -203,10 +222,10 @@
         <p>
           In the free version, the Goals and Statistics tabs show one ad banner. It is loaded and
           shown by the Google Mobile Ads SDK (Google AdMob), a third-party service from Google. To
-          serve ads, count views and clicks and prevent fraud, Google may receive the Android
-          advertising ID and other device identifiers, the IP address (and an approximate location
-          derived from it), information about the device and the app, ad views and clicks, and
-          diagnostic data. Google processes this data under its own policies:
+          serve ads, count views and clicks and prevent fraud, Google may receive device identifiers
+          (on Android, including the Android advertising ID), the IP address (and an approximate
+          location derived from it), information about the device and the app, ad views and clicks,
+          and diagnostic data. Google processes this data under its own policies:
           <a href="https://policies.google.com/technologies/ads">how Google uses data in ads</a>
           and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Your
           goals, amounts, notes and photos are never passed to ads.
@@ -214,10 +233,15 @@
         <p>
           <b>Consent.</b> Where the law requires it (for example in the European Economic Area, the
           UK and Switzerland), the app shows Google's consent form (User Messaging Platform) before
-          any ad. By default the app requests non-personalized ads; personalized ads only if you
-          explicitly agree to them in that form. You can change your choice in the app under
-          Settings → "Ad privacy options". You can reset or delete your advertising ID in Android
-          settings (Privacy → Ads).
+          any ad. By default the app requests non-personalized ads; on Android, personalized ads
+          only if you explicitly agree to them in that form. You can change your choice in the app
+          under Settings → "Ad privacy options". On Android you can reset or delete your advertising
+          ID in the system settings (Privacy → Ads).
+        </p>
+        <p>
+          <b>iPhone and iPad.</b> The app does not show Apple's tracking request (App Tracking
+          Transparency), so it has no access to Apple's advertising identifier (IDFA) and requests
+          only non-personalized ads, whatever you answer in Google's consent form.
         </p>
         <p>
           <b>GoalUp Pro</b> turns ads off completely: no banner is shown, and the app neither
@@ -231,20 +255,24 @@
             the app's folder on your device.
           </li>
           <li>
-            <b>Photos</b> are picked through the Android system picker: the app receives only the
-            image you choose and copies it into its own folder.
+            <b>Photos</b> are picked through the Android or iOS system picker: the app receives only
+            the image you choose and copies it into its own folder. On iPhone and iPad, the year
+            report picture is saved to Photos only if you choose to save it.
           </li>
           <li>
             <b>Notifications</b> — for the reminders you set up. They are scheduled on the device.
           </li>
           <li>
-            <b>Biometrics</b> — to unlock with your fingerprint or face. Android performs the check;
-            the app only learns the result. Your PIN is kept in Android's secure storage as a hash,
-            never in plain text.
+            <b>Biometrics</b> — to unlock with your fingerprint or face. The system performs the
+            check, Android or iOS (Face ID, Touch ID); the app only learns the result. Your PIN is
+            kept in secure storage (on iPhone and iPad, the iOS Keychain) as a hash, never in plain
+            text.
           </li>
           <li>
-            <b>Internet, network state and the advertising ID (AD_ID)</b> — used by ads in the free
-            version. Your savings data is not sent over the network.
+            <b>Internet, network state and the advertising ID (AD_ID)</b> on Android are used by ads
+            in the free version. On iPhone and iPad ads are also loaded over the internet, but the
+            advertising identifier is not available to the app. Your savings data is not sent over
+            the network.
           </li>
         </ul>
 
@@ -253,27 +281,36 @@
           Export files (JSON, CSV) are created only when you ask and go wherever you send them
           through the system share sheet. Weekly backups are kept on the device. If Android backup
           is turned on, the system may save app data to your Google account — Google does this under
-          its own policies, and the developer has no access to those backups. In GoalUp Pro you can
-          turn on automatic encrypted copies to a folder you choose yourself: the file is encrypted
-          on the device with your password and written only to that folder. If that folder is synced
-          to a cloud by another app you use, the file goes there under that service's rules; the
+          its own policies, and the developer has no access to those backups. On iPhone and iPad, a
+          device backup (to iCloud or a computer) may include the app's data under Apple's rules;
+          the developer has no access to it either. Weekly backups and the record of your Pro
+          purchase are left out of that backup. In the Android version, with GoalUp Pro you can turn
+          on automatic encrypted copies to a folder you choose yourself: the file is encrypted on
+          the device with your password and written only to that folder. If that folder is synced to
+          a cloud by another app you use, the file goes there under that service's rules; the
           developer has no access to the files, and we cannot recover your password.
         </p>
 
         <h2>Purchases</h2>
         <p>
-          GoalUp Pro is sold only through Google Play, as a one-time purchase or a subscription.
-          Payments are processed by Google Play under its own policies; the developer never receives
-          your payment details. To turn Pro on, the app asks Google Play on your device which Pro
-          purchases your account owns and keeps only the result (Pro on or off) on the device. This
-          is not sent anywhere: the app has no server, no analytics and no third-party payment
-          services. You can cancel a subscription in Google Play at any time.
+          GoalUp Pro is sold only through Google Play (Android) and the App Store (iPhone and iPad),
+          as a one-time purchase or a subscription. Payments are processed by Google Play or Apple
+          under their own policies; the developer never receives your payment details. To turn Pro
+          on, the app asks Google Play or the App Store on your device which Pro purchases your
+          account owns and keeps only the result (Pro on or off) on the device. This is not sent
+          anywhere: the app has no server, no analytics and no third-party payment services. You can
+          cancel a subscription at any time: on Android in Google Play, on iPhone and iPad in iOS
+          Settings → your name → Subscriptions.
         </p>
 
         <h2 id="delete-en">Deleting your data</h2>
         <p>
           Everything is removed with "Delete all data" in the settings, or when you uninstall the
-          app. Data that Google received in connection with ads is kept and deleted under Google's
+          app. Files you exported or saved to your own folder stay with you, and system backups are
+          kept under Google's or Apple's rules. On iPhone and iPad, the PIN hash may remain in the
+          Keychain after the app is removed: if you install GoalUp again without restoring from a
+          backup, the app clears the hash on first launch. "Delete all data" removes it right away.
+          Data that Google received in connection with ads is kept and deleted under Google's
           policies.
         </p>
 
