@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GoalUp — Support</title>
+    <style>
+      :root {
+        --bg: #f5f7f8;
+        --surface: #ffffff;
+        --text: #1b2a41;
+        --muted: #5b6b7f;
+        --accent: #2f6f73;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #10161f;
+          --surface: #18212c;
+          --text: #e8edf2;
+          --muted: #a6b4c6;
+          --accent: #5fb3b3;
+        }
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font:
+          16px/1.6 system-ui,
+          -apple-system,
+          'Segoe UI',
+          Roboto,
+          sans-serif;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 32px 16px 64px;
+      }
+      article {
+        background: var(--surface);
+        border-radius: 20px;
+        padding: 24px;
+        margin-top: 24px;
+      }
+      h1 {
+        margin: 0 0 4px;
+        font-size: 28px;
+      }
+      h2 {
+        margin: 28px 0 8px;
+        font-size: 19px;
+        color: var(--accent);
+      }
+      p,
+      li {
+        margin: 0 0 10px;
+      }
+      .muted {
+        color: var(--muted);
+      }
+      nav a {
+        color: var(--accent);
+        margin-right: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav><a href="#ru">Русский</a><a href="#en">English</a></nav>
+
+      <article id="ru" lang="ru">
+        <h1>Поддержка GoalUp</h1>
+        <p>
+          Напишите на <a href="mailto:fnkodirov@gmail.com">fnkodirov@gmail.com</a>. Укажите модель
+          устройства, версию системы и версию приложения (она внизу экрана «Настройки»). Из
+          приложения: «Настройки» → «Написать в поддержку».
+        </p>
+
+        <h2>Как перенести копилки на новое устройство</h2>
+        <p>
+          «Настройки» → «Бэкап и экспорт» → «Экспортировать всё»: получится один JSON-файл с
+          копилками, операциями, настройками и фото. Перенесите его на новое устройство и выберите
+          «Восстановить из файла». Текущие данные в приложении будут заменены. Файл не зашифрован,
+          храните его в надёжном месте.
+        </p>
+
+        <h2>Я купил Pro, но он не включился</h2>
+        <p>
+          Откройте экран GoalUp Pro и нажмите «Восстановить покупку». Нужен тот же аккаунт магазина,
+          с которого вы платили. Если платёж ещё подтверждается, Pro включится сам, платить второй
+          раз не нужно.
+        </p>
+
+        <h2>Как отменить подписку</h2>
+        <p>
+          На экране GoalUp Pro нажмите «Управлять подпиской» или откройте подписки в настройках
+          аккаунта магазина приложений. Pro работает до конца оплаченного месяца. Удаление
+          приложения подписку не отменяет.
+        </p>
+
+        <h2>Как вернуть деньги</h2>
+        <p>
+          Оплату и возвраты обрабатывает магазин приложений. Для покупок в App Store запрос
+          отправляют на <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.
+        </p>
+
+        <h2>Напоминания не приходят</h2>
+        <p>
+          Проверьте, что уведомления для GoalUp разрешены в настройках системы, а в приложении на
+          время напоминания не попадают «тихие часы»: «Настройки» → «Напоминания и тихие часы».
+        </p>
+
+        <h2>Я забыл код-пароль</h2>
+        <p>
+          Восстановить или сбросить код не можем и мы: он хранится только на вашем устройстве, а
+          копий ваших данных у нас нет. Если включён вход по лицу или отпечатку, войдите так и
+          сделайте экспорт. Если нет, попасть к копилкам в приложении не получится. Вернуть их можно
+          только из ранее сохранённого файла копии. Удаление приложения удаляет копилки, которые не
+          были экспортированы.
+        </p>
+
+        <h2>Как удалить свои данные</h2>
+        <p>
+          «Настройки» → «Удалить все данные». У разработчика нет сервера с вашими копилками, поэтому
+          удалять что-либо ещё не нужно.
+        </p>
+
+        <p class="muted">
+          <a href="./">Политика конфиденциальности</a> ·
+          <a href="./terms.html">Условия использования</a>
+        </p>
+      </article>
+
+      <article id="en" lang="en">
+        <h1>GoalUp Support</h1>
+        <p>
+          Write to <a href="mailto:fnkodirov@gmail.com">fnkodirov@gmail.com</a>. Please include your
+          device model, system version and app version (at the bottom of the Settings screen). From
+          the app: Settings → Contact support.
+        </p>
+
+        <h2>How do I move my goals to a new device?</h2>
+        <p>
+          Settings → Backup and export → Export everything creates one JSON file with your goals,
+          operations, settings and photos. Move it to the new device and choose “Restore from a
+          file”. This replaces everything currently in the app. The file is not encrypted, so keep
+          it somewhere safe.
+        </p>
+
+        <h2>I bought Pro, but it is not on</h2>
+        <p>
+          Open the GoalUp Pro screen and tap “Restore purchase”. Use the same store account you paid
+          with. If the payment is still being confirmed, Pro turns on by itself; there is no need to
+          pay again.
+        </p>
+
+        <h2>How do I cancel the subscription?</h2>
+        <p>
+          Tap “Manage subscription” on the GoalUp Pro screen, or open subscriptions in your app
+          store account settings. Pro works until the end of the paid month. Deleting the app does
+          not cancel the subscription.
+        </p>
+
+        <h2>How do I get a refund?</h2>
+        <p>
+          Payments and refunds are handled by the app store. For App Store purchases, send a request
+          at <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.
+        </p>
+
+        <h2>Reminders do not arrive</h2>
+        <p>
+          Check that notifications are allowed for GoalUp in the system settings and that the
+          reminder time does not fall into quiet hours: Settings → Reminders and quiet hours.
+        </p>
+
+        <h2>I forgot my PIN</h2>
+        <p>
+          We cannot recover or reset the PIN: it is stored only on your device, and we have no copy
+          of your data. If face or fingerprint unlock is on, use that and make an export. If not,
+          the goals in the app cannot be opened. They can only be restored from a backup file you
+          saved earlier. Deleting the app deletes the goals that were not exported.
+        </p>
+
+        <h2>How do I delete my data?</h2>
+        <p>
+          Settings → Delete all data. The developer has no server with your goals, so there is
+          nothing else to delete.
+        </p>
+
+        <p class="muted">
+          <a href="./">Privacy Policy</a> · <a href="./terms.html">Terms of Use</a>
+        </p>
+      </article>
+    </main>
+  </body>
+</html>
